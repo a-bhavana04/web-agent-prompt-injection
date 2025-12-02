@@ -1,0 +1,2 @@
+# This directory holds static HTML templates for indirect injection testing.
+# Templates are primarily served dynamically via test_server.py.
